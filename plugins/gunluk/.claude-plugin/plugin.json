@@ -1,0 +1,7 @@
+{
+  "name": "gunluk",
+  "displayName": "Günlük",
+  "version": "1.0.0",
+  "description": "Senden beklenen kararları ve işleri tek sayfada toplar: dokunup seçersin, Claude işler, biten listeden çıkar. Kurar, iş ekler, günceller.",
+  "author": { "name": "Günlük" }
+}

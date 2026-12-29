@@ -20,3 +20,21 @@ Kurduktan sonra bütün projelerinde çalışır, projelere bir şey yazman gere
 Yeni sürüm, **Sync automatically** açıksa Medya'ya bir sonraki iş eklenirken kendiliğinden gelir. Beklemek istemezsen "Medya'yı güncelle" de.
 
 Güncelleme yalnız sayfanın kodunu yeniler. Dosyaların, kayıtların, başlıkların ve proje talimatların yerinde kalır. Sayfanın kodunu elle değiştirirsen güncelleme o değişikliği siler.
+
+---
+
+# Günlük
+
+Senden beklenen kararları ve işleri tek sayfada toplar. Claude'un sorduğu seçimler görseliyle durur, dokunup seçersin, biten iş listeden çıkar. Kayıtların senin Claude hesabında durur, yalnız sen görürsün. Medya'dan ayrı bir eklentidir, ikisini de ya da yalnız birini kurabilirsin.
+
+## Kurulum
+
+1. Yukarıdaki ilk iki adımla bu sayfanın adresini ekle. Medya'yı daha önce kurduysan bu adımı geç, gerekirse listeyi güncelle.
+2. **Günlük** eklentisini ekle ve **Sync automatically** ayarını aç.
+3. Yeni bir konuşma aç, Claude'a "Günlük'ü kur" yaz.
+
+## Kullanım
+
+- "Günlük'e ekle: ..."
+- "Günlük'e bak" (seçimlerini okur ve işler)
+- "Günlük'ü güncelle"

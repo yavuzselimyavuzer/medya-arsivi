@@ -1,8 +1,9 @@
 {
   "name": "medya-arsivi",
-  "description": "Claude'un ürettiği video, görsel ve sesleri tek sayfada toplayan Medya",
+  "description": "Claude'un ürettiği video, görsel ve sesleri toplayan Medya ile senden bekleyen kararları ve işleri toplayan Günlük",
   "owner": { "name": "Medya" },
   "plugins": [
-    { "name": "medya-arsivi", "source": "./plugins/medya-arsivi", "description": "Medya sayfasını kurar, üretilenleri ekler, yeni sürüm çıkınca günceller" }
+    { "name": "medya-arsivi", "source": "./plugins/medya-arsivi", "description": "Medya sayfasını kurar, üretilenleri ekler, yeni sürüm çıkınca günceller" },
+    { "name": "gunluk", "source": "./plugins/gunluk", "description": "Günlük sayfasını kurar, senden bekleyen kararları ve işleri ekler, seçimlerini işler" }
   ]
 }

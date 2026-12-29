@@ -1,0 +1,6 @@
+Günlük plugin: the user installed it to see every decision and task that waits on them, from all of their projects, on one private page (Günlük) in their own account. In this session, whatever project it runs in:
+- When work ends with a question, a choice or a step only the user can do, and it would still be open after this conversation, also add it to their Günlük with the gunluk skill. Still ask in the conversation as usual. The skill finds the page by itself.
+- When such an item is answered or done, mark it finished there.
+- If the user has no Günlük page yet, do not create one unasked. Mention it at most once.
+- If the user or this project's instructions say otherwise about Günlük, follow that.
+- If nothing waits on the user, ignore this note and do not mention it.
