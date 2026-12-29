@@ -13,6 +13,7 @@ Claude'un senin için ürettiği video, görsel ve sesleri tek sayfada toplar. P
 
 - "Bunu Medya'ya ekle"
 - "Medya'ya yeni proje ekle: ..."
+- "Medya'yı bütün projelerimde kullan" (her projenin talimatına yapıştıracağın kısa metni verir)
 - "Medya'yı güncelle"
 
-Güncelleme yalnız sayfanın kodunu yeniler. Dosyaların, kayıtların ve başlıkların yerinde kalır. Sayfanın kodunu elle değiştirirsen güncelleme o değişikliği siler.
+Güncelleme yalnız sayfanın kodunu yeniler. Dosyaların, kayıtların, başlıkların ve proje talimatların yerinde kalır. Sayfanın kodunu elle değiştirirsen güncelleme o değişikliği siler.

@@ -18,7 +18,7 @@ Yalnız bir Claude projesinin içindeysen ve o projenin kimliğini (`chan_` ile 
 
 ## 3. Sayfayı yayınla
 
-1. `assets/sayfa/` içindeki beş dosyayı aynı adlarla yeni bir yapıt olarak yayınla. Başlık: Medya. Simge: archive.
+1. `assets/sayfa/` içindeki altı dosyayı aynı adlarla yeni bir yapıt olarak yayınla. Başlık: Medya. Simge: archive.
 2. Yetenekleri tanımla: `surum.json` içindeki `yetenekler`. Klasör okunacaksa yanına `"files": {"project": "<proje kimliği>"}` ekle.
 
 Sıra önemlidir: önce yayın, sonra yetenek.
@@ -52,6 +52,7 @@ Veri tablosunda `ayar/site` kaydını oluştur. Aşağıdaki adların hepsi yer 
 
 ## 5. Denetle ve bitir
 
-1. `ayar/site` kaydını geri oku, sayfanın dosya listesinde beş dosyanın durduğunu gör.
+1. `ayar/site` kaydını geri oku, sayfanın dosya listesinde altı dosyanın durduğunu gör.
 2. Proje belleği varsa bağlantıyı ve "bitip beğenilen işler Medya'ya eklenir" kuralını kaydet.
-3. Kullanıcıya bağlantıyı ver ve şunları tek kısa mesajda söyle: ürettiklerini "Medya'ya ekle" diyerek koyabilir; yeni sürüm çıkınca "Medya'yı güncelle" yeter; sayfanın kodunu elle değiştirirse güncelleme o değişikliği siler; Özelleştir > Eklentiler'de "Sync automatically" açıksa yeni sürüm ona kendiliğinden gelir.
+3. Birden çok projesi varsa `references/projeler.md` dosyasını uygula. Yapılmazsa öbür projeler Medya'dan habersiz kalır.
+4. Kullanıcıya bağlantıyı ver ve şunları tek kısa mesajda söyle: ürettiklerini "Medya'ya ekle" diyerek koyabilir; yeni sürüm çıkınca "Medya'yı güncelle" yeter; sayfanın kodunu elle değiştirirse güncelleme o değişikliği siler; Özelleştir > Eklentiler'de "Sync automatically" açıksa yeni sürüm ona kendiliğinden gelir.

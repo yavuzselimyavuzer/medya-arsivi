@@ -1,13 +1,13 @@
 ---
 name: medya
-description: Kullanıcının Medya sayfasını (Claude'un ürettiği video, görsel ve seslerin arşivi) kurar, dosya ekler, günceller. "Medya'yı kur", "Medya'yı güncelle", "Medya'ya ekle", "Medya'ya proje ekle", "bunu yayınladım" denince ve kullanıcının Medya'sı varken yeni bir görsel, video ya da ses üretilip bitince kullan.
+description: Kullanıcının Medya sayfasını (Claude'un ürettiği video, görsel ve seslerin arşivi) kurar, dosya ekler, günceller. "Medya'yı kur", "Medya'yı güncelle", "Medya'ya ekle", "Medya'ya proje ekle", "Medya projemde görünmüyor", "bunu yayınladım" denince ve kullanıcının Medya'sı varken yeni bir görsel, video ya da ses üretilip bitince kullan.
 ---
 
 # Medya
 
 Medya, kullanıcının kendi hesabında duran özel bir yapıt (artifact) sayfasıdır. Üç parçası birbirinden ayrıdır:
 
-- **Kod**: bu skill'in `assets/sayfa/` klasöründeki `index.html`, `ana.js`, `ref.js`, `kural.js`, `surum.json`. Güncelleme yalnız bunları değiştirir.
+- **Kod**: bu skill'in `assets/sayfa/` klasöründeki `index.html`, `ana.js`, `ref.js`, `kural.js`, `surum.json` ve kapak resmi `kapak-ortak.jpg`. Güncelleme yalnız bunları değiştirir.
 - **Ayar**: sayfanın veri tablosundaki `ayar/site` kaydı (projeler, bölümler, iş türleri).
 - **Kayıtlar ve dosyalar**: veri tablosundaki öteki koleksiyonlar ve sayfaya yüklenen dosyalar.
 
@@ -29,6 +29,7 @@ Yapıt araçlarının adı ortama göre değişir. Gereken işler ve olası adla
 - Kurulum: `references/kurulum.md`
 - Güncelleme: `references/guncelleme.md`
 - Dosya, yayın, referans ya da proje eklemek, ayar değiştirmek: `references/kayitlar.md`
+- Medya bir projede görünmüyor, bir projenin işleri gelmiyor ya da bütün projelerde kullanılacak: `references/projeler.md`
 
 ## Sürüm denetimi
 
@@ -37,5 +38,5 @@ Medya ile ilgili her işte, bir konuşmada bir kez: canlı sayfanın `medya-suru
 ## Değişmez kurallar
 
 - Sayfayı herkese açma, paylaşma önerme. Açabilen herkes bütün dosyaları ve kayıtları görür.
-- Kaydı ya da dosyayı kullanıcı istemeden silme. Güncelleme hiçbir kaydı değiştirmez.
+- Kaydı ya da dosyayı kullanıcı istemeden silme. Güncelleme hiçbir kaydı, ayarı ya da proje talimatını değiştirmez.
 - Tahminle "yayınlandı" kaydı yazma.

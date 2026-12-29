@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8">
 <title>Medya</title>
-<meta name="medya-surum" content="1.0.0">
+<meta name="medya-surum" content="1.1.0">
+<link rel="artifact-thumbnail" href="kapak-ortak.jpg">
 <meta name="claude:search" content="Üretilen video, görsel ve seslerin arşivi. Proje sekmeleri, Yayınlananlar ve Referanslar bölümü var. İşler alt alta dizilir, her işin en yeni hâli büyük, eski sürümleri altında durur. Dosyalar oynar, indirilir, toplu seçilip taşınır, silinir ve geri alınır. Arama, tür ve durum süzgeci, sıralama vardır. Galeri, sürüm geçmişi, dosya kütüphanesi.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -124,7 +125,7 @@ dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
 <nav><div class="kap"><div class="sira" id="sarkilar"></div>
 <div class="alt"><div class="tur" id="tur"></div><button id="sec" aria-pressed="false" hidden>Seç</button></div></div></nav>
 <main class="kap" id="liste"></main>
-<footer class="kap"><p>Yalnız bilgisayarında duran dosyalar bu listede yok, buraya eklenenler görünür. Yüklenen her dosya en çok 32 MB olabilir. Sildiklerin Silinenler'e gider, oradan geri alınır. Sürüm 1.0.0.</p></footer>
+<footer class="kap"><p>Yalnız bilgisayarında duran dosyalar bu listede yok, buraya eklenenler görünür. Yüklenen her dosya en çok 32 MB olabilir. Sildiklerin Silinenler'e gider, oradan geri alınır. Sürüm 1.1.0.</p></footer>
 <dialog id="bak" aria-label="Dosya görünümü"><div class="sahne" id="sahne"></div><div class="bilgi"><h3 id="bAd"></h3><p id="bAlt"></p><div class="dug"><button id="onc">Önceki</button><button id="son">Sonraki</button><button id="kop">Adını kopyala</button><button id="ind" class="ana">Dosyayı indir</button><button id="bTas" hidden>Taşı</button><button id="bDur" hidden>Durum</button><button id="bYay" hidden>Yayınlandı</button><button id="bRef" hidden>Referansa ekle</button><button id="bSil" class="kir" hidden>Sil</button></div></div></dialog>
 <dialog id="rb" aria-label="Referans"><div class="sahne" id="rS"></div><div class="bilgi"><h3 id="rAd"></h3><p id="rAlt"></p><p id="rCik" hidden></p>
 <label><span id="rNEt">Neden beğendin?</span><textarea id="rNeden" rows="3"></textarea></label>
