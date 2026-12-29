@@ -1,15 +1,15 @@
 {
- "surum": "1.2.0",
+ "surum": "1.2.1",
  "yetenekler": {
   "assets": {},
   "db": {},
   "downloads": {}
  },
  "dosyalar": {
-  "index.html": "385acea6783af994a04aff8957304aeba7313dbc1014876033e70012cf380a69",
+  "index.html": "4c7e06de389a277f6249f1a21aad7135214850cd2d9c987efd9a97e122761541",
   "ana.js": "122b8c46deebd4b601d0342ca4fa6af259e0707808b6fd5a9190cfa951ec67ba",
   "ref.js": "1f554b8cc49660cc95b679cb1f1d72157a31cf8617b77a5563ffb4934561c952",
   "kural.js": "0468e5ee65e8a95af7168859c5dd40c1c875fba100a90733f55d0e5411a6f8cf",
-  "kapak-ortak.jpg": "ea0985c09b5307c7f10e063d5d06a5478697c3fe11e787caa2df5915fdf5a03e"
+  "kapak-ortak.jpg": "b845e3e77851eda8a2e59b8a4e6f85be038ddf2b68e99250ea702a91bccad80f"
  }
 }

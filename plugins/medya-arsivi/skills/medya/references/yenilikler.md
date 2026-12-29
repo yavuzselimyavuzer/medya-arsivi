@@ -1,5 +1,8 @@
 # Yenilikler
 
+## 1.2.1
+Medya'nın kapak resmi yenilendi.
+
 ## 1.2.0
 Medya artık bütün projelerinde kendiliğinden çalışır, proje talimatına bir şey yapıştırman gerekmez. Yeni açtığın konuşmalarda geçerlidir. Güncellemeler de istemeden gelir.
 
