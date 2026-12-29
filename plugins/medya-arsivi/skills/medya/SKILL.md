@@ -33,7 +33,7 @@ Yapıt araçlarının adı ortama göre değişir. Gereken işler ve olası adla
 
 ## Sürüm denetimi
 
-Medya ile ilgili her işte, bir konuşmada bir kez: canlı sayfanın `medya-surum` değerini bu skill'in `assets/sayfa/surum.json` dosyasındaki `surum` ile karşılaştır. Eldeki daha yeniyse asıl işi bitir, sonra `references/guncelleme.md` dosyasını uygula. Canlı sayfa daha yeniyse hiçbir şey yapma: eklenti eski kalmıştır, kullanıcıya Özelleştir > Eklentiler bölümünde güncelleme denetlemesini söyle.
+Medya ile ilgili her işte, bir konuşmada bir kez: canlı sayfanın `medya-surum` değerini bu skill'in `assets/sayfa/surum.json` dosyasındaki `surum` ile karşılaştır. Eldeki daha yeniyse asıl işi bitir, sonra kullanıcının istemesini beklemeden `references/guncelleme.md` dosyasını uygula ve bir cümleyle haber ver. Yalnız kod elle değiştirilmişse önce sor. Canlı sayfa daha yeniyse hiçbir şey yapma: eklenti eski kalmıştır, kullanıcıya Özelleştir > Eklentiler bölümünde güncelleme denetlemesini söyle.
 
 ## Değişmez kurallar
 

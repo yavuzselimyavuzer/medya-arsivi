@@ -1,0 +1,5 @@
+Medya plugin: the user installed it to keep finished images, videos and audio from all of their projects on one private page (Medya) in their own account. In this session, whatever project it runs in:
+- When you finish an image, video or audio file and show it to the user as a result, also add it to their Medya with the medya skill. The skill finds the page by itself; no project instruction is needed.
+- If the user has no Medya page yet, do not create one unasked. Mention it at most once.
+- If the user or this project's instructions say otherwise about Medya, follow that.
+- If this session produces no such files, ignore this note and do not mention it.

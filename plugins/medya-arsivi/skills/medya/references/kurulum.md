@@ -54,5 +54,5 @@ Veri tablosunda `ayar/site` kaydını oluştur. Aşağıdaki adların hepsi yer 
 
 1. `ayar/site` kaydını geri oku, sayfanın dosya listesinde altı dosyanın durduğunu gör.
 2. Proje belleği varsa bağlantıyı ve "bitip beğenilen işler Medya'ya eklenir" kuralını kaydet.
-3. Birden çok projesi varsa `references/projeler.md` dosyasını uygula. Yapılmazsa öbür projeler Medya'dan habersiz kalır.
-4. Kullanıcıya bağlantıyı ver ve şunları tek kısa mesajda söyle: ürettiklerini "Medya'ya ekle" diyerek koyabilir; yeni sürüm çıkınca "Medya'yı güncelle" yeter; sayfanın kodunu elle değiştirirse güncelleme o değişikliği siler; Özelleştir > Eklentiler'de "Sync automatically" açıksa yeni sürüm ona kendiliğinden gelir.
+3. Öbür projeler için bir şey yaptırma: eklenti orada da yüklüdür ve sayfayı kendisi bulur (`references/projeler.md`).
+4. Kullanıcıya bağlantıyı ver ve şunları tek kısa mesajda söyle: bütün projelerinde yeni açtığı konuşmalarda biten işler Medya'ya kendiliğinden eklenir, eski konuşmalarda ve düz sohbette "Medya'ya ekle" der; yeni sürüm, Medya'ya bir sonraki iş eklenirken kendiliğinden gelir, hemen isterse "Medya'yı güncelle" der; sayfanın kodunu elle değiştirirse güncelleme o değişikliği siler; Özelleştir > Eklentiler'de "Sync automatically" açıksa yeni sürüm ona kendiliğinden gelir.

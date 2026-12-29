@@ -1,19 +1,29 @@
 # Medya'yı bütün projelerde kullanmak
 
-Medya tek sayfadır ve kullanıcının hesabında durur, projelere kopyalanmaz. Her projede ayrı sayfa kurma. Bir projenin işleri Medya'da ancak iki yoldan görünür:
+Medya tek sayfadır ve kullanıcının hesabında durur, projelere kopyalanmaz. Her projede ayrı sayfa kurma. Eklenti hesaba kurulduğu için bütün projelerde yüklenir; kullanıcının projelere bir şey yazması gerekmez:
 
-- Klasörü canlı okunan tek proje: dosyalar kendiliğinden gelir.
-- Öbür bütün projeler: o projedeki Claude biten dosyayı Medya'ya ekler. Bunu bilmesi için bağlantı ve kural o projenin talimatında yazmalıdır. Kurulum yalnız yapıldığı projede bilinir.
+- Projelerde ve Cowork'te eklenti her yeni konuşmanın başında Claude'a Medya'yı hatırlatır.
+- Düz sohbette bu hatırlatma çalışmaz. Orada bu skill kendiliğinden devreye girer, girmezse kullanıcı "Medya'ya ekle" der.
+- Eklenti kurulmadan ya da güncellenmeden önce açılmış konuşmalar bunu bilmez. Yeni konuşma açmak yeter.
 
-## Yapılacak
+## Bu projeden ilk kez eklerken
 
-1. Kullanıcıya aşağıdaki metni, bağlantıyı doldurup tek blok hâlinde ver. Medya'nın kullanılacağı her projenin talimatına yapıştırmasını söyle. Başka projenin talimatını sen değiştirmeye çalışma.
+1. Sayfayı SKILL.md'deki gibi bul. Bağlantı bu projede yazılı olmasa da yapıt listesinde çıkar.
+2. `proje` alanına ayardaki uygun adı yaz. Hiçbiri uymuyorsa bu projenin adını kullan, sekmesi kendiliğinden açılır. Projenin adını bilmiyorsan bir kez sor.
+3. Proje belleği varsa bağlantıyı ve kullanılan proje adını kaydet, sonraki konuşma aramasın.
+
+Eski işler kendiliğinden gelmez, isterse "şunları Medya'ya ekle" der. Kullanıcı bir projede Medya istemezse ekleme ve bunu o projenin belleğine yaz.
+
+## Yine de çalışmıyorsa
+
+Sırayla dene:
+
+1. Eklenti Özelleştir > Eklentiler'de açık ve güncel mi, konuşma yeni mi, bak.
+2. Bu projenin talimatını değiştirebilen bir aracın varsa kullanıcıdan izin al ve aşağıdaki metni var olan talimatın sonuna ekle. Var olanı silme. Başka projelerin talimatına dokunma.
+3. Araç yoksa metni kullanıcıya ver, proje talimatına yapıştırsın.
 
 ```
-Benim için bitirdiğin ve beğendiğim her video, görsel ve sesi Medya sayfama da ekle: <Medya bağlantısı>. Bunun için Medya eklentisini (medya skill'i) kullan, proje alanına bu projenin adını yaz. Yeni Medya sayfası kurma, başka projelerin kayıtlarını değiştirme.
+Benim için bitirdiğin her video, görsel ve sesi Medya sayfama da ekle: <Medya bağlantısı>. Bunun için medya skill'ini kullan, proje alanına bu projenin adını yaz. Yeni Medya sayfası kurma, başka projelerin kayıtlarını değiştirme.
 ```
 
-2. Bu projede bağlantı yazılı değilse ve kullanıcı Medya'yı burada kullanıyorsa, proje belleği varsa bağlantıyı ve kuralı oraya da yaz.
-3. Bir projenin sekmesi, o projeden ilk dosya eklenince ya da proje `ayar/site` listesine yazılınca açılır. Eski işler kendiliğinden gelmez, isterse "şunları Medya'ya ekle" der.
-
-Kullanıcının bu amaçla daha önce yazdığı bir talimat varsa çalıştığı sürece değiştirme.
+Kullanıcının daha önce yazdığı bir Medya talimatı varsa değiştirme, o geçerlidir.
