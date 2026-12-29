@@ -1,0 +1,7 @@
+{
+  "name": "medya-arsivi",
+  "displayName": "Medya",
+  "version": "1.0.0",
+  "description": "Claude'un ürettiği video, görsel ve sesleri tek sayfada toplar: projelere ayırır, sürümleri alt alta dizer, yayınlananları ve referansları tutar. Kurar, dosya ekler, günceller.",
+  "author": { "name": "Medya" }
+}

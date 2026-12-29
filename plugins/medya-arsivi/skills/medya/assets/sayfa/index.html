@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Medya</title>
+<meta name="medya-surum" content="1.0.0">
+<meta name="claude:search" content="Üretilen video, görsel ve seslerin arşivi. Proje sekmeleri, Yayınlananlar ve Referanslar bölümü var. İşler alt alta dizilir, her işin en yeni hâli büyük, eski sürümleri altında durur. Dosyalar oynar, indirilir, toplu seçilip taşınır, silinir ve geri alınır. Arama, tür ve durum süzgeci, sıralama vardır. Galeri, sürüm geçmişi, dosya kütüphanesi.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f0f10);--ink:light-dark(#111,#f1f1f1);--soluk:light-dark(#5b5b5f,#a7a7ad);--yuz:light-dark(#f0f0f1,#1d1d20);--cizgi:light-dark(#dcdcdf,#323237);--nokta:light-dark(#c8161d,#ff5a55)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:130px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.4 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+button,input{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation;border:0;background:none;padding:0;text-align:left}
+:focus-visible{outline:2px solid var(--nokta);outline-offset:2px}
+.kap{max-width:1180px;margin:0 auto;padding:0 16px}
+header.kap{padding-block:24px 12px}
+h1{font-size:clamp(32px,8vw,48px);line-height:1.02;font-weight:700;letter-spacing:-.02em}
+header p{color:var(--soluk);margin-top:8px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--cizgi)}
+nav .kap{padding-block:8px}
+.sira{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding:2px 16px}
+[hidden]{display:none!important}
+.sira::-webkit-scrollbar{display:none}
+.sira button{flex:none;min-height:44px;padding:0 15px;border-radius:22px;font-weight:500;background:var(--yuz)}
+.sira button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.alt{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:4px}
+.proje{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;margin:14px -16px 0;padding:0 16px}.proje::-webkit-scrollbar{display:none}
+.proje button{flex:none;min-height:44px;font-size:19px;color:var(--soluk)}.proje button[aria-pressed=true]{color:var(--ink);font-weight:700;box-shadow:inset 0 -3px var(--nokta)}
+.bul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px;max-width:760px}.bul input{grid-column:1/-1}
+@media(min-width:700px){.bul{grid-template-columns:minmax(0,1fr) auto auto}.bul input{grid-column:auto}}
+.oz{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:4px}header .oz p{margin:0}.oz button{flex:none;min-height:44px;color:var(--soluk);text-decoration:underline;text-underline-offset:4px}
+#sec{flex:none;min-height:44px;padding:0 18px;border-radius:22px;background:var(--yuz);font-weight:700}#sec[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+textarea{font:inherit;color:inherit;width:100%;border:0;border-radius:10px;padding:11px 12px;background:var(--yuz);resize:vertical;display:block}
+#ekle{margin-top:14px;max-width:760px;display:grid;gap:8px}#ekle.ust{outline:3px dashed var(--nokta);outline-offset:8px;border-radius:10px}
+.rsat{display:flex;flex-wrap:wrap;gap:8px}.rsat>*{flex:1 1 150px}.rsat button,.cips button{min-height:44px;padding:0 16px;border-radius:22px;background:var(--yuz);font-weight:500;text-align:center}
+.rsat .ana{background:var(--ink);color:var(--bg);font-weight:700}.rsat button:disabled{opacity:.4}.rsat .cips{flex:1 1 250px;flex-wrap:nowrap}.rsat .cips button{flex:1;padding:0 8px}
+.cips{display:flex;flex-wrap:wrap;gap:6px}.cips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#ekle p{font-size:15px;color:var(--soluk);overflow-wrap:anywhere}#ekle p:empty{display:none}
+.rlar{padding-top:22px}.eski.genis{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:20px 12px}
+.kare q{position:absolute;inset:0;padding:12px;overflow:hidden;font-size:15px;line-height:1.35;quotes:none;overflow-wrap:anywhere}
+.bas{font-size:20px;font-weight:700;line-height:1.1;overflow-wrap:anywhere}.kare .bas{position:absolute;left:12px;right:12px;bottom:12px}.oyn.duzet::before{display:none}
+.ne input{width:auto;flex:1 1 170px;max-width:260px;border-radius:22px;padding:0 16px}#ekle .et2{display:block;font-size:15px;color:var(--soluk);margin:4px 0 6px}#rb #rNe2 button{padding:0 14px}
+.bos.kisa{padding:18px 0 0;max-width:68ch}
+.hepsi,.isr{display:none}.secim .hepsi{display:inline-block;min-height:44px;font-size:15px;font-weight:500;color:var(--nokta);text-decoration:underline;text-underline-offset:4px}.is h3 .hepsi,.gun h3 .hepsi{margin-left:12px}
+.secim .kare[data-k]::after,.secim .isr::before{content:"";width:28px;height:28px;border-radius:50%;border:2px solid #fff;background:#0007;box-shadow:0 0 0 1px #0004}
+.secim .kare[data-k]::after{position:absolute;right:8px;top:8px}.secim .isr{display:grid;place-items:center;width:44px;height:44px;flex:none}
+.secim [data-k][aria-pressed=true]::after,.secim .isr[aria-pressed=true]::before{background:var(--nokta) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/22px}
+.secim .kare[aria-pressed=true]{outline:3px solid var(--nokta);outline-offset:2px}.secim .kare video{pointer-events:none}.secim main{padding-bottom:90px}
+.ses .sb{display:flex;align-items:center;gap:8px}
+#cubuk{position:fixed;z-index:8;left:0;right:0;bottom:0;background:var(--ink);color:var(--bg)}#cubuk .kap{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-block:10px}
+#cYazi{flex:0 0 auto;min-width:84px;margin-right:8px;font-weight:700}#cDug{display:flex;gap:8px;flex-wrap:wrap}#cDug button{min-height:44px;padding:0 16px;border-radius:22px;background:var(--bg);color:var(--ink);font-weight:700}#cDug button:disabled{opacity:.4}#cDug .kir{background:#c8161d;color:#fff}
+#haber{position:fixed;z-index:9;left:16px;right:16px;bottom:84px;margin:auto;width:fit-content;max-width:min(560px,calc(100vw - 32px));display:flex;align-items:center;gap:14px;padding:8px 18px;min-height:52px;border-radius:14px;background:#2a2a2d;color:#fff;box-shadow:0 4px 24px #0006}
+dialog #haber{bottom:auto;top:62px}
+.tur{overflow-x:auto;scrollbar-width:none}.tur button{flex:none}
+#haber button{flex:none;min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+select{font:inherit;font-weight:500;color:inherit;min-height:44px;max-width:100%;border:0;border-radius:10px;padding:0 30px 0 12px;appearance:none;background:var(--yuz) linear-gradient(45deg,transparent 50%,currentColor 50%) right 17px center/5px 5px no-repeat;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(-45deg,transparent 50%,currentColor 50%);background-position:right 17px center,right 12px center;background-size:5px 5px;background-repeat:no-repeat}
+option{background:var(--bg);color:var(--ink)}
+.duz .eski{margin-top:12px}.gun{padding-top:26px}.gun h3{font-size:22px;font-weight:700}.gun h3 span{font-weight:400;color:var(--soluk);font-size:15px;margin-left:6px}
+.tur{display:flex;gap:14px}.tur button{min-height:44px;color:var(--soluk)}
+.tur button[aria-pressed=true]{color:var(--ink);font-weight:700;box-shadow:inset 0 -3px var(--nokta)}
+input{width:100%;min-height:44px;border:0;border-radius:10px;padding:0 12px;background:var(--yuz)}
+section{padding-top:34px}
+section>h2{font-size:clamp(28px,7vw,40px);line-height:1.05;font-weight:700;letter-spacing:-.02em;display:flex;align-items:center;gap:12px}
+section>h2::before{content:"";width:.5em;height:.5em;border-radius:50%;background:var(--nokta);flex:none}
+.is{padding:20px 0 24px;border-bottom:1px solid var(--cizgi)}
+.is:last-child{border:0}
+.is h3{font-size:20px;font-weight:700;line-height:1.2}
+.is h3 span{font-weight:400;color:var(--soluk);font-size:15px;margin-left:6px}
+.duzen{display:grid;gap:18px;margin-top:12px}
+@media(min-width:820px){.duzen.iki{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:start}}
+.kare{display:block;width:100%;position:relative;overflow:hidden;border-radius:10px;background:var(--yuz)}
+.kare i{position:absolute;inset:0;background-repeat:no-repeat}
+.kare img,.kare video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.yokdosya{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:10px;font-size:14px;color:var(--soluk)}
+.bilgi a{color:inherit;font-weight:500;text-underline-offset:3px}
+.oyn{position:absolute;left:8px;bottom:8px;display:flex;align-items:center;gap:6px;background:#000b;color:#fff;border-radius:14px;padding:3px 10px 3px 9px;font-size:13px;line-height:20px}
+.oyn::before{content:"";border:5px solid transparent;border-left:8px solid #fff;border-right:0}
+.buyuk .kare{margin-inline:auto 0}
+.yazi{margin-top:8px;overflow-wrap:anywhere}.yazi small{display:block;font-size:14px;color:var(--soluk)}
+.yazi b{font-weight:500}
+.et{color:var(--nokta);font-weight:500}
+.eski{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:14px 10px;align-items:start}
+@media(min-width:820px){.eski{grid-template-columns:repeat(auto-fill,minmax(138px,1fr))}}
+.eski .kare{aspect-ratio:1;border-radius:8px}
+.eski .yazi{font-size:14px;line-height:1.25;margin-top:5px}.eski small{font-size:13px}
+.daha{min-height:44px;margin-top:10px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.ses{display:grid;gap:4px;padding:10px 0}.ses audio{width:100%;height:44px;margin-top:4px}
+.bos{padding:40px 0;color:var(--soluk)}
+footer.kap{padding-block:30px 60px;color:var(--soluk);font-size:14px;max-width:68ch}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#0c0c0d;color:#f3f3f3;overflow:hidden}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+.sahne{position:relative;display:grid;place-items:center;overflow:hidden;padding:56px 8px 8px}
+.sahne img,.sahne video{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.sahne video{width:100%;height:100%}
+.sahne .kare{background:none;border-radius:0}
+.kapat{position:absolute;z-index:2;right:10px;top:8px;min-height:44px;padding:0 16px;border-radius:22px;background:#2a2a2d}
+.sayi{position:absolute;left:16px;top:18px;font-size:15px;color:#b9b9be}
+.bilgi{padding:12px 16px 18px;max-width:900px;width:100%;margin:0 auto}
+.bilgi p{color:#b9b9be;font-size:14px;overflow-wrap:anywhere}.bilgi h3{font-size:18px;line-height:1.25}
+.dug{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}
+.dug button{min-height:46px;border-radius:12px;background:#2a2a2d;text-align:center;font-weight:500}
+.dug button:disabled{opacity:.35}.dug .ana{background:#f3f3f3;color:#111}
+.dug a{min-height:46px;border-radius:12px;display:grid;place-items:center;text-align:center;font-weight:700;text-decoration:none}.dug .kir{color:#ff8a86}
+#bak .dug{grid-template-columns:repeat(3,1fr)}#bak .dug button{padding:0 4px;font-size:15px;line-height:1.15}@media(min-width:700px){.dug{grid-template-columns:repeat(3,1fr)}#bak .dug{grid-template-columns:repeat(5,1fr)}}
+#pn{width:min(520px,100vw);height:auto;max-height:92dvh;margin:auto auto 0;background:var(--bg);color:var(--ink);border-radius:18px 18px 0 0;overflow:auto}#pn[open]{display:block}#pn::backdrop{background:#0009}#pF{padding:20px 16px 22px}
+#pn h3{font-size:22px;line-height:1.15}#pn p{color:var(--soluk);font-size:15px;margin-top:4px}#pn p:empty{display:none}#pn label,#pn .et2{display:block;margin-top:14px;font-weight:500}#pn label>*{margin-top:6px}#pn select{width:100%}#pn .cips{margin-top:8px}#pn .rsat{margin-top:20px}#pUy{color:var(--nokta)!important}
+@media(min-width:700px){#pn{margin:auto;border-radius:18px}}@media(max-width:699px){#cYazi{flex-basis:100%}#cDug{gap:6px}#cDug button{padding:0 13px;font-size:15px}.secim main{padding-bottom:210px}.secim>#haber{bottom:180px}}
+#rb{overflow:auto}#rb[open]{display:block}#rb .sahne{padding:16px;min-height:150px;background:#000}#rb .sahne img,#rb .sahne video{max-height:52dvh}#rb .sahne video{height:auto}#rb .sahne audio{width:min(100%,520px)}#rb a{color:inherit}#rb .dug .ana{color:#111}
+#rb label,#rb .et2{display:block;margin-top:14px;font-weight:500}#rb label>*{margin-top:6px}#rb textarea,#rb input,#rb select,#rb .cips button{background-color:#2a2a2d}#rb select{width:100%}#rb option{background:#2a2a2d;color:#f3f3f3}#rb .cips{margin-top:14px}#rb .cips button[aria-pressed=true]{background:#f3f3f3;color:#111}
+#rb #rCik{margin-top:14px;color:#f3f3f3;font-size:16px}.duzyazi{white-space:pre-wrap;overflow-wrap:anywhere;max-width:68ch;max-height:46dvh;overflow:auto;font-size:17px}
+</style></head><body>
+<header class="kap"><h1>Medya</h1><div class="proje" id="projeler" role="group" aria-label="Projeler"></div>
+<form id="ekle" hidden><textarea id="rMetin" rows="2" aria-label="Bağlantı ya da metin" placeholder="YouTube, X, Instagram bağlantısı ya da metin yapıştır, yanına nedenini yaz"></textarea>
+<div class="rsat"><select id="rKime" aria-label="Kimin için"></select><div class="cips" id="rSevE" role="group" aria-label="Beğeni"><button type="button" value="1" aria-pressed="true">Beğendim</button><button type="button" value="0" aria-pressed="false">Beğenmedim</button></div><input id="rYeni" hidden aria-label="Firma ya da kişi adı" placeholder="Firma ya da kişi adı"></div>
+<select id="rSarki" aria-label="Hangi bölüm" hidden></select>
+<div><span class="et2">Ne için? İstediğin kadar seç, boş da kalabilir</span><div class="cips ne" id="rNe" role="group" aria-label="Ne için"></div></div>
+<div class="rsat"><button type="button" id="rDosya">Dosya seç</button><button class="ana" id="rEkle">Ekle</button></div>
+<input type="file" id="rGir" multiple hidden accept="image/*,video/mp4,video/webm,.mov,.pdf,.txt,.md,.srt"><p id="rDurum" aria-live="polite"></p></form>
+<div class="oz"><p id="ozet" aria-live="polite"></p><button id="copAc">Silinenler</button></div>
+<div class="bul"><input id="ara" type="search" placeholder="Ara: kapak, story, logo" aria-label="Arşivde ara"><select id="goster" aria-label="Neler görünsün"><option value="">Her şey</option><option value="son">Yalnız son hâller</option><option value="ele">Elenenler gizli</option><option value="hazir">Yüklemeye hazır</option></select><select id="dizi" aria-label="Sıralama"><option value="">İşe göre</option><option value="yeni">En yeni</option><option value="eski">En eski</option><option value="ad">Ada göre</option><option value="boy">En büyük</option></select><select id="neF" aria-label="Ne için olanlar" hidden></select></div></header>
+<nav><div class="kap"><div class="sira" id="sarkilar"></div>
+<div class="alt"><div class="tur" id="tur"></div><button id="sec" aria-pressed="false" hidden>Seç</button></div></div></nav>
+<main class="kap" id="liste"></main>
+<footer class="kap"><p>Yalnız bilgisayarında duran dosyalar bu listede yok, buraya eklenenler görünür. Yüklenen her dosya en çok 32 MB olabilir. Sildiklerin Silinenler'e gider, oradan geri alınır. Sürüm 1.0.0.</p></footer>
+<dialog id="bak" aria-label="Dosya görünümü"><div class="sahne" id="sahne"></div><div class="bilgi"><h3 id="bAd"></h3><p id="bAlt"></p><div class="dug"><button id="onc">Önceki</button><button id="son">Sonraki</button><button id="kop">Adını kopyala</button><button id="ind" class="ana">Dosyayı indir</button><button id="bTas" hidden>Taşı</button><button id="bDur" hidden>Durum</button><button id="bYay" hidden>Yayınlandı</button><button id="bRef" hidden>Referansa ekle</button><button id="bSil" class="kir" hidden>Sil</button></div></div></dialog>
+<dialog id="rb" aria-label="Referans"><div class="sahne" id="rS"></div><div class="bilgi"><h3 id="rAd"></h3><p id="rAlt"></p><p id="rCik" hidden></p>
+<label><span id="rNEt">Neden beğendin?</span><textarea id="rNeden" rows="3"></textarea></label>
+<div class="cips" id="rSev" role="group" aria-label="Beğeni"></div><span class="et2">Hangi dili beğendin?</span><div class="cips" id="rDil" role="group" aria-label="Dil" style="margin-top:6px"></div>
+<label>Kimin için<select id="rK2"></select></label><input id="rYeni2" hidden aria-label="Firma ya da kişi adı" placeholder="Firma ya da kişi adı" style="margin-top:8px">
+<label id="rS2Et" hidden>Hangi bölüm<select id="rSarki2"></select></label><span class="et2">Ne için?</span><div class="cips ne" id="rNe2" role="group" aria-label="Ne için" style="margin-top:6px"></div>
+<div class="dug"><a id="rAc" class="ana" target="_blank" rel="noopener noreferrer" hidden></a><button id="rGor">Ekran görüntüsü ekle</button><button id="rSil" class="kir">Sil</button><button id="rTamam">Tamam</button></div><p id="rKay" aria-live="polite" style="margin-top:10px"></p>
+<input type="file" id="rGir2" accept="image/*" hidden></div></dialog>
+<dialog id="pn" aria-labelledby="pAd"><form method="dialog" id="pF"><h3 id="pAd"></h3><p id="pAlt"></p><div id="pG"></div><p id="pUy" aria-live="polite"></p><div class="rsat"><button type="button" id="pVaz">Vazgeç</button><button class="ana" id="pTm"></button></div></form></dialog>
+<div id="cubuk" hidden role="toolbar" aria-label="Seçilenler"><div class="kap"><span id="cYazi" aria-live="polite"></span><div id="cDug"></div></div></div>
+<div id="haber" role="status" hidden></div>
+<script>{
+// Açılış: kişinin ayarı veri tablosundan (ayar/site) okunur, sonra sayfanın kodu yüklenir. Kod güncellenince ayar ve kayıtlar yerinde kalır.
+const bellek=()=>{try{return JSON.parse(localStorage.getItem('medya-ayar'))}catch{return null}},eski=bellek();
+document.getElementById('ozet').textContent='Yükleniyor';
+const oku=(async()=>{const db=await claude.use('db');if(!db)return null;const s=await db.doc('ayar/site').get();if(!s.exists)return null;const a=JSON.parse(JSON.stringify(s.data()));try{localStorage.setItem('medya-ayar',JSON.stringify(a))}catch{}return a})().catch(()=>null);
+Promise.race([oku,new Promise(k=>setTimeout(k,eski?3000:8000))]).then(a=>{window.MEDYA_AYAR=a||eski||{};
+  const D=['kural.js','ana.js','ref.js'];D.forEach((d,i)=>{const e=document.createElement('script');e.src=d;e.async=false;if(i===D.length-1)e.onload=()=>Medya.ac1();document.body.append(e)})})
+}</script></body></html>
