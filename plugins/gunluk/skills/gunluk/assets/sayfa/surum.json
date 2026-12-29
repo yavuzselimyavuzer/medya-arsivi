@@ -1,13 +1,13 @@
 {
- "surum": "1.0.0",
+ "surum": "1.0.1",
  "yetenekler": {
   "db": {},
   "assets": {},
   "comments": {}
  },
  "dosyalar": {
-  "index.html": "869f77cd20c44593a5b0c24c5a07c50d70e20713fef69c4fa8b3eb3e5a3a66c9",
+  "index.html": "374409c9211beda1a967efae2c42595fb67ff2e1167b420a22971edf9d8d2051",
   "gunluk.js": "fa0ba9dbeaafeb807607b96fac637d47081c5537443b4ced2563f925a998cf71",
-  "kapak-ortak.jpg": "b9d5b9f77cf2027c8e22413cae9ce9829fcc608e9e92823b82319191cf0d26a2"
+  "kapak-ortak.jpg": "74cccd4973dc42820bb752d69e1c3ef5b9b67d4e51e95bf501b3094d2a9d7dfb"
  }
 }
